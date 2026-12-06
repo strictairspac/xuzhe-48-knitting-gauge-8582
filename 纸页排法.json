@@ -1,0 +1,112 @@
+{
+  "total_rows": 72,
+  "flower_rows": 9,
+  "page_cap": 24,
+  "flower_count": 8,
+  "pages": [
+    {
+      "page": 1,
+      "start": 1,
+      "end": 18,
+      "row_count": 18,
+      "kind": "flower-aligned",
+      "segments": [
+        {
+          "flower": 1,
+          "start_row": 1,
+          "end_row": 9,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        },
+        {
+          "flower": 2,
+          "start_row": 10,
+          "end_row": 18,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        }
+      ],
+      "continuation_in": "无：本页每朵花都从花内第1行开始，不跨页"
+    },
+    {
+      "page": 2,
+      "start": 19,
+      "end": 36,
+      "row_count": 18,
+      "kind": "flower-aligned",
+      "segments": [
+        {
+          "flower": 3,
+          "start_row": 19,
+          "end_row": 27,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        },
+        {
+          "flower": 4,
+          "start_row": 28,
+          "end_row": 36,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        }
+      ],
+      "continuation_in": "无：本页每朵花都从花内第1行开始，不跨页"
+    },
+    {
+      "page": 3,
+      "start": 37,
+      "end": 54,
+      "row_count": 18,
+      "kind": "flower-aligned",
+      "segments": [
+        {
+          "flower": 5,
+          "start_row": 37,
+          "end_row": 45,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        },
+        {
+          "flower": 6,
+          "start_row": 46,
+          "end_row": 54,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        }
+      ],
+      "continuation_in": "无：本页每朵花都从花内第1行开始，不跨页"
+    },
+    {
+      "page": 4,
+      "start": 55,
+      "end": 72,
+      "row_count": 18,
+      "kind": "flower-aligned",
+      "segments": [
+        {
+          "flower": 7,
+          "start_row": 55,
+          "end_row": 63,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        },
+        {
+          "flower": 8,
+          "start_row": 64,
+          "end_row": 72,
+          "local_from": 1,
+          "local_to": 9,
+          "whole": true
+        }
+      ],
+      "continuation_in": "无：本页每朵花都从花内第1行开始，不跨页"
+    }
+  ]
+}
